@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:b2t/app.dart';
+import 'package:media_player/app.dart';
 
 void main() {
   testWidgets('App opens the temporary screen', (tester) async {
