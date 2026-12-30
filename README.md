@@ -1,17 +1,21 @@
-# b2t
+# Мой музыкальный плеер
 
-A new Flutter project.
+Пробюный проект медиаплеера на Flutter для Android и Windows
 
-## Getting Started
+## Текущее состояние
 
-This project is a starting point for a Flutter application.
+Приложение запускается и показывает временный экран
+Структура проекта подготовлена, но функции медиаплеера пока не реализованы
 
-A few resources to get you started if this is your first Flutter project:
+## Планируемые возможности
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Импорт аудиофайлов с устройства
+- Воспроизведение музыки и управление очередью
+- Библиотека треков, поиск и избранное
+- Плейлисты и сохранение настроек
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Запуск
+
+Установите зависимости командой `flutter pub get`
+Для запуска используйте `flutter run -d windows`
+выберите Android-устройство из списка `flutter devices`
